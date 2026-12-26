@@ -1,8 +1,8 @@
-# Dados do Ementário: TJDFT
+# Dados do Ementário: TJDFT de 2024 em diante
 
 Este repositório só publica os arquivos de dados da pesquisa de jurisprudência. O site e o código ficam em
 [projeto-jurisprudencia](https://github.com/arthurbcanfild/projeto-jurisprudencia).
 
-A coleta ainda está em andamento. A publicação semanal começa depois da conferência dos processos em segredo de justiça. Para rodar na hora: Actions, "Publicar dados", "Run workflow".
+Os anos de 2022 e 2023 ficam no [jurisprudencia-dados-4](https://github.com/arthurbcanfild/jurisprudencia-dados-4). Para rodar na hora: Actions, "Publicar dados", "Run workflow".
 
 Pedido de remoção de dados pessoais: [página "Como funciona"](https://arthurbcanfild.github.io/projeto-jurisprudencia/sobre.html#remocao).
